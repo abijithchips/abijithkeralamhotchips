@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abijith Keralam Hot Chips</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; background:#0b0b0b; color:#fff; }
+    header { background:linear-gradient(90deg,#b30000,#ff1a1a); padding:20px; text-align:center; font-size:26px; font-weight:bold; }
+    .container { padding:20px; }
+    .section { margin-bottom:25px; }
+    .section h2 { color:#ff4d4d; border-bottom:2px solid #ff1a1a; padding-bottom:5px; }
+    .item { background:#1a1a1a; padding:10px; margin:8px 0; border-radius:8px; border-left:4px solid #ff1a1a; }
+    .btn { display:inline-block; margin-top:10px; padding:12px 18px; text-decoration:none; border-radius:5px; color:#fff; margin-right:10px; }
+    .whatsapp { background:#25D366; }
+    .upi { background:#007bff; }
+    .form-box { background:#1a1a1a; padding:15px; border-radius:10px; margin-top:20px; }
+    input, textarea, select { width:100%; padding:10px; margin:8px 0; border-radius:5px; border:none; }
+    .submit-btn { background:#ff1a1a; color:white; padding:12px; border:none; border-radius:5px; width:100%; }
+    footer { text-align:center; padding:15px; background:#111; margin-top:20px; }
+  </style>
+</head>
+<body>
+
+<header>
+  Abijith Keralam Hot Chips 🔥<br>
+  <small>Fresh Kerala Snacks & Sweets</small>
+</header>
+
+<div class="container">
+
+  <div class="section">
+    <h2>🍌 Chips Varieties</h2>
+    <div class="item">Banana Chips</div>
+    <div class="item">Masala Chips</div>
+    <div class="item">Pepper Chips</div>
+    <div class="item">Tapioca Chips</div>
+    <div class="item">Jackfruit Chips</div>
+  </div>
+
+  <div class="section">
+    <h2>🍯 Halwa Varieties</h2>
+    <div class="item">Black Halwa</div>
+    <div class="item">White Halwa</div>
+    <div class="item">Pineapple Halwa</div>
+    <div class="item">Dry Fruit Halwa</div>
+  </div>
+
+  <!-- Buttons -->
+  <a class="btn whatsapp" href="https://wa.me/919876543210">Order on WhatsApp</a>
+  <a class="btn upi" href="upi://pay?pa=yourupi@upi&pn=AbijithChips">Pay Now</a>
+
+  <!-- Order Form -->
+  <div class="form-box">
+    <h2>📝 Place Your Order</h2>
+    <form onsubmit="sendOrder(); return false;">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="text" id="phone" placeholder="Phone Number" required>
+      <textarea id="address" placeholder="Delivery Address" required></textarea>
+      <select id="item">
+        <option>Banana Chips</option>
+        <option>Banana Long Chips</option>
+        <option>Banana 4Cut Chips</option>
+        <option>Sharkkara Upperi </option>   
+        <option>Masala Chips</option>
+        <option>Pepper Chips</option>
+        <option>Jackfruit Chips</option>
+        <option>Sweet Chips</option>
+        <option>Potato Salt/Chilly</option>
+        <option>Sweet Potato</option>
+        <option>Chena</option>    
+        <option> Red Normal Halwa</option>
+        <option> White Normal Halwa</option>
+        <option> Pineaple Halwa</option>
+        <option> Banana Halwa</option>
+        <option> Badam Halwa</option>
+        <option> Pista Halwa</option>
+        <option> Dry Fruit Halwa</option>
+        <option> Black Halwa</option>
+        <option> Wheat Halwa</option>
+        <option> Tender Coconut Halwa</option>
+        <option> Mango Halwa</option>
+        <option> Jack Fruit Halwa</option>
+        <option> Green Chilly Halwa</option>
+        <option> Dates Halwa</option>
+        <option> Kunafa</option>     
+      </select>
+      <input type="number" id="qty" placeholder="Quantity" required>
+      <button class="submit-btn" type="submit">Submit Order</button>
+    </form>
+  </div>
+
+</div>
+
+<footer>
+  📞 Contact: 8610100635 <br>
+  💰 UPI: rlabkv-2@okhdfcbank <br>
+  ❤️ Thank you for supporting our business
+</footer>
+
+<script>
+function sendOrder() {
+  var name = document.getElementById('name').value;
+  var phone = document.getElementById('phone').value;
+  var address = document.getElementById('address').value;
+  var item = document.getElementById('item').value;
+  var qty = document.getElementById('qty').value;
+
+  var message = `Order Details:%0AName: ${name}%0APhone: ${phone}%0AItem: ${item}%0AQty: ${qty}%0AAddress: ${address}`;
+
+  window.open(`https://wa.me/919876543210?text=${message}`);
+}
+</script>
+
+</body>
+</html>
